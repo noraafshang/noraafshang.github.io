@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://noraafshang.github.io/sitemap.xml
