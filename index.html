@@ -259,9 +259,14 @@ ul.pts{margin:0 0 1em;padding-left:1.1em}ul.pts li{margin-bottom:6px;max-width:6
 <style>
 .ind{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);margin-top:28px;align-items:start}
 .role{margin-bottom:18px}
-#industry .role{margin-top:28px}
-.ind-a{margin-top:0;align-items:center}
-.ind-b{margin-top:clamp(28px,4vw,44px)}
+#industry h2+.role{margin-top:28px}
+.ind-a{margin-top:0;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start}
+@media(max-width:860px){.ind-a{grid-template-columns:1fr}}
+.ind-a p{margin-top:0}
+.ind-b{margin-top:clamp(20px,3vw,32px)}
+.ind-b .pts{margin-top:0}
+#industry .pg{margin-top:clamp(28px,4vw,40px)}
+.ind-b .plate:first-child{margin-top:0}
 .role .when{font-size:14px;color:var(--mute)}
 .map{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
 .map th{text-align:left;font-weight:600;padding:8px 10px;border-bottom:2px solid var(--ink)}
@@ -276,6 +281,7 @@ ul.pts{margin:0 0 1em;padding-left:1.1em}ul.pts li{margin-bottom:6px;max-width:6
 <div class="ind ind-a">
 <div>
 <p><b>Clinical motivation.</b> Intravitreal injection is currently the primary route for delivering therapeutics to the posterior segment of the eye. Unlike topical eye drops or systemic administration, it delivers the drug directly into the vitreous humor, placing the therapeutic close to the retina while bypassing the blood–retinal barrier. As a result, intravitreal injection has become the standard of care for many retinal diseases, including age-related macular degeneration, diabetic retinopathy and retinal vein occlusion.</p>
+<p>Many biologics, however, clear from the vitreous quickly, so patients need repeated injections. I supported long-acting depot formulations for new modalities, including peptides and antibodies, where the hydrogel mesh must hold API microparticles in place and slow their release.</p>
 </div>
 <div>
 <figure class="plate"><img src="assets/img/coop-eye-injection.png" alt="Eye cross-section with a needle entering through the sclera behind the lens and placing a depot in the vitreous humor" loading="lazy"><figcaption>Intravitreal injection: the needle passes through the sclera behind the lens and leaves the depot in the vitreous.</figcaption></figure>
@@ -283,7 +289,6 @@ ul.pts{margin:0 0 1em;padding-left:1.1em}ul.pts li{margin-bottom:6px;max-width:6
 </div>
 <div class="ind ind-b">
 <div>
-<p>Many biologics, however, clear from the vitreous quickly, so patients need repeated injections. I supported long-acting depot formulations for new modalities, including peptides and antibodies, where the hydrogel mesh must hold API microparticles in place and slow their release.</p>
 <ul class="pts">
 <li>Applied particle-tracking microrheology, multiphoton microscopy, rheology and image analysis to depot microstructure, API distribution and transport.</li>
 <li>Ran ex vivo intravitreal depot injections in rabbit vitreous to study depot formation and transport under physiologically relevant conditions.</li>
@@ -300,7 +305,7 @@ ul.pts{margin:0 0 1em;padding-left:1.1em}ul.pts li{margin-bottom:6px;max-width:6
 <div class="pg">
 <div>
 <div class="role"><h3>Procter &amp; Gamble</h3><div class="when">Visiting Scholar (NSF GOALI partnership) · West Chester, OH · Summers 2023 and 2024</div></div>
-<ul class="pts"><li>Built a mechanistic understanding of fiber–surfactant interactions in cellulose suspensions, showing how surfactant charge controls gelation, network stiffness and pore structure relevant to structured consumer formulations.</li><li>Proposed and evaluated bio-based rheology modifiers for consumer and cosmetic products, linking structure to performance while lowering manufacturing cost.</li></ul>
+<ul class="pts"><li>Collaborated with P&amp;G scientists throughout my Ph.D., conducting monthly research meetings to present findings, discuss technical challenges, and align research objectives with industry-driven formulation needs.</li><li>Built a mechanistic understanding of fiber–surfactant interactions in cellulose suspensions, showing how surfactant charge controls gelation, network stiffness and pore structure relevant to structured consumer formulations.</li><li>Proposed and evaluated bio-based rheology modifiers for consumer and cosmetic products, linking structure to performance while lowering manufacturing cost.</li></ul>
 </div>
 <div>
 <h3>How my expertise maps to drug-product development</h3>
