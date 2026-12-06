@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nora Afshang</title>
+<meta name="description" content="Nora Afshang, Ph.D. — chemical engineer working on drug-product development, rheology, microrheology and formulation characterization.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a scientist's portfolio: calm, exact, figures first, few hues
+   IDEA   a fluorescence microscope field: probes that diffuse, slow and arrest as a network forms
+   PICTURE live particle-tracking field in the hero, driven by temperature across the LCST
+   COLOUR white ground, near-black ink, Congo-red accent (her fluorescence stain), dark field for the scope
+   TYPE   IBM Plex Sans 700 for heads, 400 for text
+   LAYOUT name and summary across the top, scope field full width beneath; sections pair text with its figure */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1114);--ink:light-dark(#121417,#e9ebee);--mute:light-dark(#555b63,#a3a9b1);--line:light-dark(#e3e5e8,#272b31);--panel:light-dark(#f5f6f7,#171a1e);--red:light-dark(#c81f37,#ff5c72);--field:#07090c;--blue:light-dark(#1e3fa8,#7d9cff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:68px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:700}
+h3{font-size:21px;font-weight:600;letter-spacing:-.01em}
+p{margin:0 0 .9em;max-width:68ch}
+a{color:var(--red)}
+img,video{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(44px,6vw,84px);padding-inline:max(5vw,16px)}
+.mute{color:var(--mute)}
+.small{font-size:14px}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px;max-width:70ch}
+.plate{background:#fff;border:1px solid var(--line);border-radius:6px;padding:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.nav b{font-weight:700;font-size:17px;margin-right:auto}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap}
+.nav nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:4px 0;border-bottom:2px solid transparent}
+.nav nav a:hover,.nav nav a:focus-visible{border-color:var(--red)}
+@media(max-width:700px){.nav nav{gap:12px;overflow-x:auto;flex-wrap:nowrap;width:100%}.nav nav a{flex:none}}
+</style>
+<header class="nav"><div class="wrap"><b>Nora Afshang</b>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#research">Research</a><a href="#industry">Industry</a><a href="#publications">Publications</a><a href="#skills">Skills</a><a href="#beyond">Beyond the lab</a><a href="#contact">Contact</a></nav></div></header>
+
+<style>
+.hero{background:var(--field);color:#eef0f2;padding-top:clamp(32px,4.5vw,60px);padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"pic name" "pic lede" "facts facts";column-gap:clamp(24px,4vw,52px);row-gap:0;align-items:center}
+.portrait{grid-area:pic;width:clamp(160px,17vw,230px);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px;border:1px solid #2a3038;align-self:center}
+.nm{grid-area:name;align-self:end}
+.jt{margin:8px 0 0;font-size:clamp(16px,1.5vw,19px);color:#ff8394;font-weight:500}
+.tagline{margin:22px 0 0;font-size:clamp(24px,2.6vw,34px);font-weight:600;line-height:1.12;letter-spacing:-.02em;color:#fff;max-width:24ch}
+.hero h1{font-size:clamp(38px,5vw,64px);line-height:1.02;font-weight:700;letter-spacing:-.03em}
+.hl{grid-area:lede;align-self:start}
+.hero .lede{font-size:clamp(18px,1.7vw,21px);line-height:1.45;margin:16px 0 0;color:#d6d9dd;max-width:52ch}
+.who{margin:12px 0 0;font-size:15px;color:#9aa1a9}.who b{color:#fff;font-weight:600}
+.facts{grid-area:facts;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:clamp(26px,3.5vw,40px) 0 0;border-top:1px solid #232830;padding-top:18px}
+.facts div{padding-right:24px}
+.facts div+div{border-left:1px solid #232830;padding-left:24px}
+.facts dt{font-size:13px;color:#9aa1a9}
+.facts dd{margin:2px 0 0;font-size:15.5px;color:#eef0f2}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid #ff5c72;color:#fff;background:#c81f37}
+.btn.ghost{background:transparent;border-color:#454b53;color:#eef0f2}
+.btn:hover{filter:brightness(1.1)}.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.scope{position:relative;margin-top:clamp(24px,3vw,36px);height:clamp(230px,26vw,320px);border-top:1px solid #1d2229}
+.scope canvas{position:absolute;inset:0;width:100%;height:100%}
+.ctl{position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:14px;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;background:rgba(7,9,12,.82);border:1px solid #232830;border-radius:8px;padding:10px 14px;font-size:14px;color:#c9cdd2}
+.ctl label{display:flex;align-items:center;gap:10px;flex:1 1 260px}
+.ctl output{font-variant-numeric:tabular-nums;color:#fff;font-weight:600;white-space:nowrap}
+.ctl .state{white-space:nowrap}
+.ctl .state b{color:#ff8394}
+input[type=range]{flex:1;accent-color:#ff5c72;height:44px;min-width:120px}
+.scopenote{position:absolute;top:10px;right:max(5vw,16px);font-size:13px;color:#7d848c}
+@media(max-width:760px){.facts{grid-template-columns:1fr;gap:12px}.facts div+div{border-left:0;padding-left:0}}
+@media(max-width:600px){.hero .top{grid-template-columns:96px minmax(0,1fr);grid-template-areas:"pic name" "lede lede" "facts facts";column-gap:16px}.portrait{width:96px;border-radius:8px}.nm{align-self:center}.hero h1{font-size:clamp(28px,8vw,36px)}.jt{font-size:15px}.scope{height:300px}.scopenote{display:none}.ctl{gap:4px 14px;padding:8px 12px}}
+</style>
+<section class="band hero" aria-label="Introduction">
+<div class="wrap top">
+<img class="portrait" src="assets/img/headshot.jpg" alt="Portrait of Nora Afshang" width="640" height="800">
+<div class="nm"><h1>Nora Afshang, Ph.D.</h1><p class="jt">Chemical Engineer · Purdue University</p></div>
+<div class="hl">
+<p class="tagline">From microstructure to material performance.</p>
+<p class="lede">I study how composition, processing and molecular interactions shape complex materials, and translate those insights into functional formulations and advanced drug delivery systems.</p>
+<div class="btns"><a class="btn" href="mailto:mafshang@purdue.edu">Email me</a><a class="btn ghost" href="https://www.linkedin.com/in/noraafshang/" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="#publications">Publications</a></div>
+</div>
+<dl class="facts">
+<div><dt>Ph.D., Chemical Engineering</dt><dd>Purdue University · Advisor Prof. Kelly M. Schultz</dd></div>
+<div><dt>Industry</dt><dd>Boehringer Ingelheim co-op, ophthalmic delivery · P&amp;G visiting scholar</dd></div>
+<div><dt>Core methods</dt><dd>Rheology · Particle-tracking microrheology · Quantitative microscopy</dd></div>
+</dl>
+</div>
+<div class="scope" id="scope">
+<canvas id="field" aria-label="Simulated fluorescent probe particles whose motion slows as temperature passes 16 °C"></canvas>
+<span class="scopenote">Simulated probes, 1 µm</span>
+<div class="ctl">
+<label for="temp">Temperature <input id="temp" type="range" min="4" max="28" step="0.1" value="8"> <output id="tout">8.0 °C</output></label>
+<span class="state">MSD slope α ≈ <b id="aout">0.91</b> · <span id="sout">viscoelastic fluid</span></span>
+</div>
+</div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.tl{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px}
+.tl li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center}
+.tl img{width:96px;height:64px;object-fit:cover;border-radius:5px}
+.tl b{display:block;font-weight:600}
+.aw{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:14px}
+.aw li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;font-size:15.5px}
+.aw .yr{font-weight:700;font-variant-numeric:tabular-nums}
+.aw b{font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;font-size:14.5px}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap about">
+<div>
+<h2>About</h2>
+<p style="margin-top:18px">I am a chemical engineer with pharmaceutical industry experience in sterile drug-product development, formulation characterization and sustained-release delivery for peptides and antibodies. My work asks one question across very different materials: how do processing conditions and molecular interactions set microstructure, and how does that microstructure decide how a product flows, stays stable and releases what it carries?</p>
+<p>My Ph.D. was an academic–industrial collaboration with Procter &amp; Gamble on microfibrillated cellulose as a renewable rheological modifier. Paper products leave behind large amounts of cellulose-based waste, and we asked whether that material could be repurposed into something functional and higher-value: could we understand and engineer cellulose fiber networks well enough to use them as sustainable rheological modifiers in complex formulations?</p>
+<p>At Boehringer Ingelheim I carried the same structure-to-performance approach into long-acting ophthalmic drug products, characterizing intravitreal depots in physiologically relevant ex vivo models.</p>
+<p>I design mechanistic studies, run them myself, write the analysis code, and work across formulation, analytical development and materials science teams.</p>
+<h3 style="margin-top:28px">Core expertise</h3>
+<div class="chips"><span>Formulation &amp; biomaterial characterization</span><span>Intravitreal &amp; sustained drug delivery</span><span>Rheology &amp; microrheology</span><span>Particle transport &amp; diffusion</span><span>Polymer &amp; surface chemistry</span><span>Microscopy &amp; image analysis</span><span>Structure–property–performance relationships</span></div>
+</div>
+<div>
+<h3>Education</h3>
+<ul class="tl">
+<li><img src="assets/img/purdue.jpg" alt="Purdue University gateway arch" loading="lazy"><div><b>Ph.D., Chemical Engineering</b>Purdue University, West Lafayette, IN · GPA 3.90</div></li>
+<li><img src="assets/img/lehigh.jpg" alt="Lehigh University campus in autumn" loading="lazy"><div><b>M.S., Chemical and Biomolecular Engineering</b>Lehigh University, Bethlehem, PA · 2022–2023 · GPA 3.70</div></li>
+<li><img src="assets/img/shiraz.jpg" alt="Aerial view of Shiraz University" loading="lazy"><div><b>B.Sc., Chemistry</b>Shiraz University, Iran · 2017–2021</div></li>
+</ul>
+<h3 style="margin-top:28px">Recognition</h3>
+<ul class="aw">
+<li><span class="yr">2026</span><div><b>Third place, Future of Rheology Invited Session</b>, 97th Society of Rheology Annual Meeting, Boston. After the yearlong virtual Future of Rheology seminar series I was named one of six top presenters, received an Excellent Speaker Award, and was invited to present “Reversible Dehydration of Microfibrillated Cellulose for Sustainable Formulation Design” (with K. Schultz, M. Caggioni and S. Lindberg).</div></li>
+<li><span class="yr">2024</span><div><b>Poster Award</b>, 95th Society of Rheology Annual Meeting, Austin, for “Quantifying the Dynamic Phase Transition of Thermoresponsive Microfibrillated Cellulose with Multiple Particle Tracking Microrheology” (with S. He, M. Caggioni, S. Lindberg and K. Schultz).</div></li>
+</ul>
+</div>
+</div></section>
+
+<style>
+.res{background:var(--panel);border-block:1px solid var(--line)}
+.linkbtn{background:none;border:0;padding:8px 0;min-height:44px;color:var(--red);font:inherit;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.pj{border:1px solid var(--line);border-radius:12px;background:var(--bg);margin-top:16px;overflow:hidden}
+.pj:first-of-type{margin-top:24px}
+.pj summary{list-style:none;cursor:pointer;padding:18px clamp(16px,2vw,24px)}
+.pj summary::-webkit-details-marker{display:none}
+.pj summary:hover .tog{background:var(--red);color:#fff}
+.pj summary:focus-visible{outline:2px solid var(--red);outline-offset:-2px;border-radius:12px}
+.sm{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr) auto;gap:clamp(16px,2.6vw,32px);align-items:center}
+.cover{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff;box-shadow:0 1px 0 var(--line)}
+.cover img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#fff;padding:8px}
+.jn{display:flex;justify-content:space-between;gap:10px;align-items:baseline;background:#121417;color:#fff;padding:8px 12px;font-size:13.5px}
+.jn b{font-weight:600;font-style:italic}
+.jn span{color:#ff8394;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.st{display:block}
+.st h3{margin:0}
+.st .tag{margin:6px 0 6px}
+.teaser{display:block;font-size:15.5px;color:var(--ink);max-width:70ch}
+.tog{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid var(--red);border-radius:999px;color:var(--red);font-weight:600;font-size:14.5px;white-space:nowrap;transition:background .15s}
+.tog::before{content:"Expand"}
+.tog::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.pj[open] .tog::before{content:"Collapse"}
+.pj[open] .tog{background:var(--red);color:#fff}
+.pj[open] .tog::after{transform:rotate(-135deg) translateY(-2px)}
+.pj .proj,.pj .proj:first-of-type{margin:0;padding:clamp(22px,3vw,32px) clamp(16px,2vw,24px) clamp(24px,3vw,36px);border-top:1px solid var(--line)}
+@media(max-width:860px){.sm{grid-template-columns:minmax(180px,240px) minmax(0,1fr)}.tog{grid-column:2;justify-self:start}}
+@media(max-width:600px){.sm{grid-template-columns:1fr;row-gap:14px}.tog{grid-column:1}.tog{grid-column:1/-1;justify-self:start}.teaser{font-size:15px}}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:start;padding-top:clamp(36px,5vw,60px);margin-top:clamp(36px,5vw,60px);border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;margin-top:20px;padding-top:0}
+.tag{font-size:14px;color:var(--mute);margin:10px 0 14px}
+.tag a{color:var(--red)}
+.figs{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.figs .wide{grid-column:1/-1}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:10px;margin:18px 0}
+.nums div{border-left:3px solid var(--red);padding:2px 0 2px 12px}
+.nums b{display:block;font-size:22px;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.nums span{font-size:14px;color:var(--mute)}
+ul.pts{margin:0 0 1em;padding-left:1.1em}ul.pts li{margin-bottom:6px;max-width:66ch}
+.why{background:#121417;color:#e9ebee;border-radius:10px;padding:18px 20px;margin-top:22px}
+.why h4{margin:0 0 10px;font-size:15px;font-weight:600;color:#ff8394}
+.why ul{margin:0;padding-left:1.1em;display:grid;gap:8px;font-size:15px;line-height:1.5}
+.why b{color:#fff;font-weight:600}
+:root[data-theme=dark] .why{background:#1d2127;border:1px solid #2b3038}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .why{background:#1d2127;border:1px solid #2b3038}}
+.movies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.movies figure{background:#000;border-radius:6px;overflow:hidden}
+.movies img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;image-rendering:pixelated}
+.movies figcaption{color:#d9dde1;background:#0b0d10;margin:0;padding:6px 8px;font-size:13.5px}
+@media(max-width:860px){.proj{grid-template-columns:1fr}}
+@media(max-width:480px){.figs{grid-template-columns:1fr}}
+</style>
+<section class="band res" id="research"><div class="wrap">
+<h2>Research</h2>
+<p class="mute" style="margin-top:12px">Microfibrillated cellulose (MFC) is a renewable, high-aspect-ratio material capable of forming interconnected fiber networks at low concentrations. My research focuses on engineering its surface chemistry and controlling interfiber interactions to tailor network formation, dynamic phase transitions, and structural recovery. By linking microstructural evolution to macroscopic material properties, I aim to guide the design of sustainable, high-performance formulations.</p>
+<p class="small" style="margin:10px 0 0"><button type="button" class="linkbtn" id="openall">Expand all projects</button></p>
+
+<details class="pj"><summary><span class="sm"><span class="cover"><img src="assets/img/toc-thermo.jpg" alt="Graphical abstract: Engineering and Characterizing Stimuli-Responsive Materials" loading="lazy"><span class="jn"><b>J. Rheol. · I&amp;EC Research</b><span>2025</span></span></span><span class="st"><h3>Engineering and Characterizing Stimuli-Responsive Materials</h3><p class="tag">Two papers: material design and bulk gelation (I&amp;EC Research), dynamic transition by microrheology (J. Rheol.)</p><span class="teaser">Engineering renewable, temperature-responsive cellulose to control gelation and material properties, connecting molecular interactions and microstructure to bulk rheological behavior.</span></span><span class="tog" aria-hidden="true"></span></span></summary>
+<article class="proj">
+<div>
+<p>I engineered thermoresponsive microfibrillated cellulose (MFC) by grafting a temperature-responsive polyetheramine (Jeffamine M2005, LCST ≈ 16 °C) onto oxidized cellulose fibers, creating a renewable material with tunable viscoelastic properties. Using bulk rheology, I established how fiber concentration relative to the critical interaction concentration (c**) governs the initial network elasticity, while temperature modulates material properties through changes in polymer conformation and interfiber interactions.</p>
+<p>Multiple particle tracking (MPT) microrheology enabled characterization of the dynamic sol–gel and gel–sol phase transitions at the microscale. Time-cure superposition identified the critical transition temperature, while van Hove displacement analysis revealed that microstructural heterogeneity reaches a maximum near the phase transition during both heating and cooling. Together, these findings establish a multiscale understanding of how molecular interactions govern network formation and macroscopic material performance.</p>
+<div class="nums"><div><b>c** ≈ 0.2 wt%</b><span>fiber interaction concentration</span></div><div><b>15.7 ± 1.5 °C</b><span>critical gel temperature, matching the polymer LCST</span></div></div>
+<aside class="why"><h4>Why it matters</h4><ul><li><b>Concentration-dependent rheology.</b> Where the concentration sits relative to the interaction threshold sets the starting elasticity, the same interaction-driven behavior that governs viscosity in any concentrated formulation.</li><li><b>Stimulus-triggered transitions.</b> A phase transition pinned to a known temperature lets structure and flow be switched on demand during processing or use.</li><li><b>Thermal history.</b> Hysteresis between heating and cooling shows that a material's past conditions shape its current structure and physical stability.</li></ul></aside>
+</div>
+<div class="figs">
+<figure class="plate"><img src="assets/img/fig-temp-sweep.png" alt="Temperature sweep of storage and loss moduli for thermoresponsive and bare MFC" loading="lazy"><figcaption>Bulk temperature sweeps: thermoresponsive MFC stiffens near 16 °C; bare MFC does not respond.</figcaption></figure>
+<figure class="plate"><img src="assets/img/fig-alpha-temp.png" alt="MSD slope alpha versus temperature during heating and cooling" loading="lazy"><figcaption>MSD slope α falls from fluid-like to arrested on heating and recovers on cooling, with hysteresis.</figcaption></figure>
+<figure class="plate wide"><img src="assets/img/fig-msd-heating.png" alt="Mean-squared displacement curves coloured by temperature" loading="lazy"><figcaption>Probe mean-squared displacements across the transition, coloured by temperature.</figcaption></figure>
+</div>
+</article></details>
+
+<details class="pj"><summary><span class="sm"><span class="cover"><img src="assets/img/toc-surfactant.jpg" alt="Graphical abstract: Surfactant-driven colloidal phase transitions" loading="lazy"><span class="jn"><b>Langmuir</b><span>2023</span></span></span><span class="st"><h3>Surfactant-driven colloidal phase transitions</h3><p class="tag">With S. He (first author)</p><span class="teaser">Characterizing how surfactant charge governs gelation kinetics, fiber network formation, and microstructural evolution through simultaneous microrheological characterization at two length scales.</span></span><span class="tog" aria-hidden="true"></span></span></summary>
+<article class="proj">
+<div>
+<p>Surface-oxidized microfibrillated cellulose (OMFC), with its negatively charged surface, undergoes surfactant-induced gelation, with the kinetics and network architecture strongly dependent on surfactant charge. Using bidisperse multiple particle tracking (MPT) microrheology with 0.5 and 2 µm probe particles embedded in the same sample, we simultaneously characterized network evolution at two length scales.</p>
+<ul class="pts"><li><b>Anionic surfactant (SDS):</b> Gradual fiber association and progressive network formation.</li><li><b>Cationic surfactant (BDDAB):</b> Rapid gelation followed by length-scale-dependent structural rearrangement, restoring the mobility of smaller probes while larger probes remain confined, providing insight into the characteristic network pore size.</li><li><b>Concentration-dependent network formation:</b> Increasing the initial fiber concentration results in a more tightly associated network at the gel point. Bulk rheology further reveals that cationic surfactant-induced gels exhibit higher stiffness but yield at lower strains than their anionic counterparts.</li></ul>
+<p>These findings establish how surfactant–fiber interactions govern gelation kinetics, microstructural evolution, and mechanical properties. By linking formulation chemistry to network architecture and rheological behavior, this work provides a scientific framework for designing cellulose-based rheological modifiers tailored to the performance requirements of diverse surfactant-based formulations.</p>
+<aside class="why"><h4>Why it matters</h4><ul><li><b>Interaction-driven formulation design.</b> Changing additive charge changed how fast and how tightly the network formed. Tuning surface and intermolecular interactions is a direct lever on viscosity and physical stability.</li><li><b>Material-efficient characterization.</b> MPT needs less than 50 µL, so new formulations can be screened early, when material is limited.</li><li><b>Network mechanics.</b> Mesh size, yield stress and structural recovery govern suspension stability, redispersibility and size-dependent transport.</li></ul></aside>
+</div>
+<div>
+<div class="movies">
+<figure><img src="assets/video/mpt-liquid.webp" alt="Probe particles diffusing freely" width="150" height="150" loading="lazy"><figcaption>Liquid · 5 min</figcaption></figure>
+<figure><img src="assets/video/mpt-viscoelastic.webp" alt="Probe particles with restricted motion" width="150" height="150" loading="lazy"><figcaption>Viscoelastic · 30 min</figcaption></figure>
+<figure><img src="assets/video/mpt-gel.webp" alt="Probe particles arrested in a gel" width="150" height="150" loading="lazy"><figcaption>Gel · 120 min</figcaption></figure>
+</div>
+<figure class="plate" style="margin-top:14px"><img src="assets/img/toc-surfactant.jpg" alt="MSD slope versus normalized gelation time for anionic and cationic surfactant, with cartoons of the fiber network and 0.5 and 2 micron probes at each stage" loading="lazy"><figcaption>MSD slope α (1 = free diffusion, 0 = arrested) for 0.5 and 2 µm probes in the same sample. With anionic surfactant the network tightens gradually; with cationic surfactant both probes arrest on contact, then fibers rearrange so small probes escape while large ones stay trapped. Fewer than 50 µL per measurement.</figcaption></figure>
+</div>
+</article></details>
+
+<details class="pj"><summary><span class="sm"><span class="cover"><img src="assets/img/toc-drying.jpg" alt="Graphical abstract: Process history and structure recovery" loading="lazy"><span class="jn"><b>Manuscript under review</b><span>2026</span></span></span><span class="st"><h3>Process history and structure recovery</h3><p class="tag">Invited talk, third place, Society of Rheology 2026</p><span class="teaser">Characterizing how drying-induced fiber aggregation compromises network recovery and how surface modification and polymer blending preserve microstructure and rheological functionality upon rehydration.</span></span><span class="tog" aria-hidden="true"></span></span></summary>
+<article class="proj">
+<div>
+<p>Microfibrillated cellulose (MFC) is typically stored and transported as an aqueous suspension, so its high water content raises transport costs and environmental impact. Removing that water, however, promotes strong interfiber interactions and irreversible aggregation, so the original microstructure and rheological functionality are hard to recover. To address this, I studied three formulations, unmodified MFC, TEMPO-oxidized MFC (OMFC) and MFC blended with carboxymethyl cellulose (MFC–CMC), each vacuum dried or freeze dried and then redispersed.</p>
+<p><b>Bulk rheology: quantifying mechanical recovery.</b> Vacuum drying caused irreversible network collapse in unmodified MFC, while freeze drying allowed more effective redispersion across all formulations. However, measurements on multiple aliquots of the same freeze-dried, redispersed sample showed substantial variability, particularly for unmodified MFC. That variability became the real question: where does it come from?</p>
+<p><b>Microscopy and microrheology: resolving microstructural recovery.</b> I combined confocal microscopy with AI-assisted image segmentation (Segment Anything for Microscopy, µSAM) to quantify fiber aggregation, and multiple particle tracking (MPT) microrheology to assess network reformation and local mechanical properties. Both pointed the same way: unmodified MFC leaves dense aggregates and a broken network, OMFC partly recovers, and MFC–CMC returns almost unchanged.</p>
+<div class="nums"><div><b>0.41 → 0.92</b><span>bare MFC MSD slope after freeze drying: network lost</span></div><div><b>R ≈ 1.2</b><span>MFC–CMC aggregate-size ratio, dried / never-dried. Close to 1 means fiber size barely changes, so the microstructure survives drying and redispersion.</span></div></div>
+<aside class="why"><h4>Why it matters</h4><ul><li><b>Process-induced aggregation.</b> Drying and other processing steps can lock in irreversible aggregation that the final product never recovers from.</li><li><b>Surface modification and additives.</b> Formulation chemistry can protect structure through processing and preserve redispersibility.</li><li><b>Quantitative imaging.</b> Segmentation and size distributions turn microscopy into measurable microstructural characterization.</li><li><b>Sample-to-sample variability.</b> Variability is a signal, a direct read-out of homogeneity and formulation consistency.</li></ul></aside>
+</div>
+<div class="figs">
+<figure class="plate"><img src="assets/img/fig-vacuum-dried.png" alt="Storage modulus before and after vacuum drying" loading="lazy"><figcaption>Vacuum drying: bare MFC collapses; OMFC and MFC–CMC keep their modulus.</figcaption></figure>
+<figure class="plate"><img src="assets/img/fig-freeze-dried.png" alt="Storage modulus before and after freeze drying with spread bands" loading="lazy"><figcaption>Freeze drying: all redisperse, but spread between aliquots is widest for bare MFC.</figcaption></figure>
+<figure class="plate wide"><img src="assets/img/fig-confocal-usam.png" alt="Confocal images and µSAM segmentation for three formulations, never-dried and freeze-dried" loading="lazy"><figcaption>Confocal images and µSAM segmentation (top: never-dried; bottom: freeze-dried and redispersed) for bare MFC, OMFC and MFC–CMC.</figcaption></figure>
+<figure class="plate wide"><img src="assets/img/fig-cumulative.png" alt="Cumulative size distributions of segmented objects for bare MFC, OMFC and MFC–CMC, never-dried versus freeze-dried" loading="lazy"><figcaption>Size distributions of segmented objects. Freeze drying shifts bare MFC and OMFC to larger sizes (geometric-mean diameter ratio 2.8 and 2.1); MFC–CMC barely moves (1.2).</figcaption></figure>
+<figure class="plate wide"><img src="assets/img/fig-mpt-schematic.png" alt="Bar chart of MSD slope for never-dried and freeze-dried MFC, OMFC and MFC–CMC, beside schematics of each fiber network before and after drying" loading="lazy"><figcaption>Microrheology checks the network itself. Bare MFC jumps from a constrained network (α ≈ 0.41) to near-free diffusion (α ≈ 0.92) as fibers collapse into dense bundles; OMFC loosens into clusters; MFC–CMC keeps the same network and the same α before and after drying (light bars: never-dried; dark bars: freeze-dried).</figcaption></figure>
+
+</div>
+</article></details>
+</div></section>
+
+<style>
+.ind{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);margin-top:28px;align-items:start}
+.role{margin-bottom:18px}
+.role .when{font-size:14px;color:var(--mute)}
+.map{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
+.map th{text-align:left;font-weight:600;padding:8px 10px;border-bottom:2px solid var(--ink)}
+.map td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.map td:first-child{font-weight:500;width:42%}
+.pg{margin-top:clamp(36px,5vw,56px);padding-top:clamp(28px,4vw,44px);border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:860px){.ind,.pg{grid-template-columns:1fr}}
+</style>
+<section class="band" id="industry"><div class="wrap">
+<h2>Industry experience</h2>
+<div class="ind">
+<div>
+<div class="role"><h3>Boehringer Ingelheim</h3><div class="when">Materials &amp; Analytical Sciences Co-op · Ophthalmic Drug Delivery &amp; Biomaterials · Ridgefield, CT · Spring 2026</div></div>
+<p><b>Clinical motivation.</b> Intravitreal injection is currently the primary route for delivering therapeutics to the posterior segment of the eye. Unlike topical eye drops or systemic administration, it delivers the drug directly into the vitreous humor, placing the therapeutic close to the retina while bypassing the blood–retinal barrier. As a result, intravitreal injection has become the standard of care for many retinal diseases, including age-related macular degeneration, diabetic retinopathy and retinal vein occlusion.</p>
+<p>Many biologics, however, clear from the vitreous quickly, so patients need repeated injections. I supported long-acting depot formulations for new modalities, including peptides and antibodies, where the hydrogel mesh must hold API microparticles in place and slow their release.</p>
+<ul class="pts">
+<li>Applied particle-tracking microrheology, multiphoton microscopy, rheology and image analysis to depot microstructure, API distribution and transport.</li>
+<li>Ran ex vivo intravitreal depot injections in rabbit vitreous to study depot formation and transport under physiologically relevant conditions.</li>
+<li>Wrote Python software for automated microscopy analysis, nanoparticle transport quantification and microstructural characterization.</li>
+<li>Worked across formulation, analytical development and materials science teams on pipeline programs.</li>
+</ul>
+<p class="small mute">Schematics only; no proprietary data are shown.</p>
+<figure class="plate" style="margin-top:18px"><img src="assets/img/coop-eye-injection.png" alt="Eye cross-section with a needle entering through the sclera behind the lens and placing a depot in the vitreous humor" loading="lazy"><figcaption>Intravitreal injection: the needle passes through the sclera behind the lens and leaves the depot in the vitreous.</figcaption></figure>
+</div>
+<div>
+<figure class="plate"><img src="assets/img/coop-depot.png" alt="Schematic of a hydrogel depot: polymer network holding API microparticles while drug diffuses out" loading="lazy"><figcaption>The depot concept: the mesh retains microparticles while drug diffuses out slowly.</figcaption></figure>
+<figure class="plate" style="margin-top:14px"><img src="assets/img/coop-exvivo.png" alt="Ex vivo workflow: rabbit eye, intravitreal depot injection, multiple particle tracking in a dish" loading="lazy"><figcaption>From in vitro to ex vivo: probes of several sizes report mesh size and heterogeneity inside the depot and in vitreous.</figcaption></figure>
+</div>
+</div>
+<div class="pg">
+<div>
+<div class="role"><h3>Procter &amp; Gamble</h3><div class="when">Visiting Scholar (NSF GOALI partnership) · West Chester, OH · Summers 2023 and 2024</div></div>
+<ul class="pts"><li>Built a mechanistic understanding of fiber–surfactant interactions in cellulose suspensions, showing how surfactant charge controls gelation, network stiffness and pore structure relevant to structured consumer formulations.</li><li>Proposed and evaluated bio-based rheology modifiers for consumer and cosmetic products, linking structure to performance while lowering manufacturing cost.</li></ul>
+</div>
+<div>
+<h3>How my expertise maps to drug-product development</h3>
+<div style="overflow-x:auto"><table class="map stack">
+<thead><tr><th>What I bring</th><th>Where it applies</th></tr></thead>
+<tbody>
+<tr><td>Polymer and colloid interactions</td><td>Protein–protein and particle–particle interactions</td></tr>
+<tr><td>Dynamic phase transitions</td><td>Aggregation, phase behaviour and physical stability</td></tr>
+<tr><td>Rheology and microrheology</td><td>High-concentration viscosity and injectability</td></tr>
+<tr><td>Particle tracking and diffusion</td><td>Mobility, transport and local microenvironment</td></tr>
+<tr><td>DLS and CG-MALS</td><td>Size, aggregation and interaction characterization</td></tr>
+<tr><td>Microscopy and image analysis</td><td>Particle morphology and size distribution</td></tr>
+<tr><td>Drying and redispersion</td><td>Lyophilization, reconstitution, process-induced change</td></tr>
+<tr><td>Hydrogel and depot formulations</td><td>Long-acting and non-conventional delivery</td></tr>
+</tbody></table></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.pubs{background:var(--panel);border-block:1px solid var(--line)}
+.phead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 24px}
+.sch{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--red);border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
+.sch:hover{background:var(--red);color:#fff}
+.plist{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:0}
+.plist li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid var(--line)}
+.plist .yr{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.plist .t{font-weight:600;font-size:17.5px;line-height:1.35;display:block;margin-bottom:4px;color:var(--ink);text-decoration:none}
+.plist a.t:hover{color:var(--red);text-decoration:underline}
+.plist .au{font-size:15px;color:var(--mute)}
+.plist .au b{color:var(--ink);font-weight:600}
+.plist .j{font-size:15px;font-style:italic}
+</style>
+<section class="band pubs" id="publications"><div class="wrap">
+<div class="phead"><h2>Publications</h2><a class="sch" href="https://scholar.google.com/citations?user=jvWXg2gAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile</a></div>
+<ol class="plist">
+<li><span class="yr">2026</span><div><span class="t">Reversible dehydration of microfibrillated cellulose for sustainable formulation design</span><span class="au"><b>Afshang, M.</b>, Kaboolian, M., Lindberg, S., Caggioni, M., Schultz, K. M.</span><br><span class="j">Under review</span></div></li>
+<li><span class="yr">2025</span><div><a class="t" href="https://doi.org/10.1122/8.0001040" target="_blank" rel="noopener">Quantifying the dynamic phase transition of thermoresponsive microfibrillated cellulose with multiple particle tracking microrheology</a><span class="au"><b>Afshang, M.</b>, He, S., Caggioni, M., Lindberg, S., Schultz, K. M.</span><br><span class="j">Journal of Rheology</span> 69(6), 843–853</div></li>
+<li><span class="yr">2025</span><div><a class="t" href="https://doi.org/10.1021/acs.iecr.4c04653" target="_blank" rel="noopener">Characterizing dynamic gelation of thermoresponsive microfibrillated cellulose</a><span class="au"><b>Afshang, M.</b>, He, S., Caggioni, M., Lindberg, S., Schultz, K. M.</span><br><span class="j">Industrial &amp; Engineering Chemistry Research</span> 64(10), 5417–5427 · William B. Russel Festschrift</div></li>
+<li><span class="yr">2023</span><div><a class="t" href="https://doi.org/10.1021/acs.langmuir.3c01347" target="_blank" rel="noopener">Characterizing phase transitions of microfibrillated cellulose induced by anionic and cationic surfactants</a><span class="au">He, S., <b>Afshang, M.</b>, Caggioni, M., Lindberg, S., Schultz, K. M.</span><br><span class="j">Langmuir</span> 39(35), 12346–12356 · open access</div></li>
+<li><span class="yr">2023</span><div><a class="t" href="https://doaj.org/article/0bc182d194774755954aff7b49ad2878" target="_blank" rel="noopener">Rapid and effective removal of heavy metal ions from aqueous solution using nanostructured clay particles</a><span class="au">Ghasemi, H., <b>Afshang, M.</b>, Gilvari, T., Aghabarari, B., Mozaffari, S.</span><br><span class="j">Results in Surfaces and Interfaces</span> 10, 100097</div></li>
+</ol>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:28px 40px;margin-top:24px}
+.sk h3{font-size:17px;margin-bottom:8px}
+.sk p{font-size:15.5px;color:var(--mute)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 40px;margin-top:clamp(32px,4vw,52px);padding-top:clamp(28px,4vw,40px);border-top:1px solid var(--line)}
+.two ul{margin:8px 0 0;padding-left:1.1em;font-size:15.5px}.two li{margin-bottom:5px}
+</style>
+<section class="band" id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="sk">
+<div><h3>Rheology</h3><p>Oscillatory shear (amplitude, frequency, temperature and time sweeps), gelation analysis, flow curves, yield stress, thixotropy, creep and recovery. Multiple particle tracking microrheology, time-cure superposition, heterogeneity analysis.</p></div>
+<div><h3>Analytical instrumentation</h3><p>Rheometers, DLS, zeta potential, CG-MALS, AFM, confocal and multiphoton microscopy, NMR, ICP-MS, UV–Vis, HPLC, LC-MS, lyophilization.</p></div>
+<div><h3>Formulation &amp; materials</h3><p>Injectable, ophthalmic and intravitreal depot formulations; hydrogels; surface chemistry and polymer grafting; synthetic chemistry; microfluidic device fabrication; 3D printing; 3D human mesenchymal stem cell culture; tissue dissection.</p></div>
+<div><h3>Computation &amp; analysis</h3><p>Python, MATLAB, IDL, C/C++, ImageJ/Fiji, µSAM segmentation, Gaussian, ChemDraw, Aspen Plus, LaTeX. Diffusion and transport modeling.</p></div>
+</div>
+<div class="two">
+<div><h3>Teaching &amp; mentoring</h3><ul><li>Teaching Assistant, Separation Process Engineering, Purdue (2024–present)</li><li>Teaching Assistant, Heat and Mass Transfer, Lehigh (2022–2023)</li><li>Mentored undergraduates on molecular release from MFC (Purdue) and eco-friendly alternatives to petroleum-based rheology modifiers (Lehigh)</li></ul></div>
+<div><h3>Service</h3><ul><li>Parenteral Drug Association (PDA): Coordinator, Sterile Processing / Parenteral Drug Manufacturing Interest Group (2025–present)</li></ul></div>
+<div><h3>Certifications &amp; workshops</h3><ul><li>Pharmacology Essentials, Harvard Medical School</li><li>Pre-formulation: Physicochemical Properties of Drug Substance and Drug Product (Novartis / Coursera)</li><li>Rheological Measurements · Colloid &amp; Interfacial Phenomena · Formulation &amp; Microstructure (P&amp;G) · Innovation &amp; Entrepreneurship</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.beyond{background:var(--panel);border-top:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+.gal figure{position:relative}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
+.gal figcaption{font-size:14px}
+@media(max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band beyond" id="beyond"><div class="wrap">
+<h2>Beyond the lab</h2>
+<p class="mute" style="margin-top:12px">When I’m not studying how materials respond to stress, I’m putting people under a different kind of stress as an F45 coach, exploring hiking trails, or helping run PDA’s Sterile Processing Interest Group.</p>
+<div class="gal">
+<figure><img src="assets/img/hike-canyon.jpg" alt="Nora standing in front of red canyon cliffs" loading="lazy"><figcaption>Hiking</figcaption></figure>
+<figure><img src="assets/img/hike-overlook.jpg" alt="Nora on a rock above a wooded valley" loading="lazy"><figcaption>Travel</figcaption></figure>
+<figure><img src="assets/img/f45-coach.jpg" alt="Nora at an F45 Training studio" loading="lazy"><figcaption>F45 coach</figcaption></figure>
+<figure><img src="assets/img/pda-event.jpg" alt="Nora at a PDA conference" loading="lazy"><figcaption>PDA volunteer</figcaption></figure>
+</div>
+</div></section>
+
+<style>
+.foot{background:var(--field);color:#e9ebee}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+.foot h2{color:#fff}
+.foot p{color:#c4c9cf}
+.foot .cl{display:grid;gap:8px;font-size:16px}
+.foot .cl a{color:#ff8394;overflow-wrap:anywhere}
+.foot small{display:block;margin-top:36px;color:#7d848c;font-size:13px}
+@media(max-width:700px){.foot .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="band foot" id="contact"><div class="wrap">
+<div><h2>Let's talk formulation</h2><p style="margin-top:14px">I'm interested in drug-product development, formulation characterization and long-acting delivery roles. I'm always glad to discuss rheology, microrheology or a characterization problem you are working on.</p></div>
+<div class="cl"><span>Email: <a href="mailto:mafshang@purdue.edu">mafshang@purdue.edu</a></span><span>LinkedIn: <a href="https://www.linkedin.com/in/noraafshang/" target="_blank" rel="noopener">noraafshang</a></span><span>Google Scholar: <a href="https://scholar.google.com/citations?user=jvWXg2gAAAAJ&amp;hl=en" target="_blank" rel="noopener">publication profile</a></span><span>Davidson School of Chemical Engineering, Purdue University</span></div>
+</div><div class="wrap"><small>© 2026 Nora (Mehrnoosh) Afshang. Figures from my publications; the hero animation is an illustrative simulation.</small></div></footer>
+
+<script>
+{
+const cv=document.getElementById('field'),ctx=cv.getContext('2d'),slider=document.getElementById('temp'),tout=document.getElementById('tout'),aout=document.getElementById('aout'),sout=document.getElementById('sout');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W=0,H=0,dpr=1,T=8,auto=true,dir=1,parts=[];
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const gauss=()=>{let u=rnd()||1e-9,v=rnd();return Math.sqrt(-2*Math.log(u))*Math.cos(6.2832*v)};
+const alphaOf=t=>0.02+0.90/(1+Math.exp((t-15.7)/1.4));
+function stateOf(a){return a>0.8?'viscoelastic fluid':a>0.25?'network forming':'arrested gel'}
+function init(){parts=[];const n=Math.round(Math.min(110,W*H/5200));for(let i=0;i<n;i++){const x=rnd()*W,y=rnd()*H;parts.push({x,y,ax:x,ay:y,r:1.6+rnd()*1.8,b:.55+rnd()*.45,tr:[]})}}
+function size(){const r=cv.getBoundingClientRect();dpr=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);init();if(reduce)for(let i=0;i<60;i++)step();draw()}
+function step(){const a=alphaOf(T),D=0.006+5.2*Math.pow(a,2.2),k=0.004+0.3*Math.pow(1-a,2);
+for(const p of parts){p.x+=-k*(p.x-p.ax)+Math.sqrt(2*D)*gauss();p.y+=-k*(p.y-p.ay)+Math.sqrt(2*D)*gauss();
+if(a>0.5){p.ax+= (p.x-p.ax)*0.02;p.ay+=(p.y-p.ay)*0.02}
+if(p.x<-20){p.x+=W+40;p.ax+=W+40;p.tr=[]}if(p.x>W+20){p.x-=W+40;p.ax-=W+40;p.tr=[]}if(p.y<-20){p.y+=H+40;p.ay+=H+40;p.tr=[]}if(p.y>H+20){p.y-=H+40;p.ay-=H+40;p.tr=[]}
+p.tr.push(p.x,p.y);if(p.tr.length>120)p.tr.splice(0,2)}}
+function draw(){ctx.fillStyle='#07090c';ctx.fillRect(0,0,W,H);
+const net=1-alphaOf(T);if(net>0.05){ctx.strokeStyle=`rgba(200,40,60,${0.10*net})`;ctx.lineWidth=1;ctx.beginPath();seed=99;for(let i=0;i<60;i++){const x=rnd()*W,y=rnd()*H,l=60+rnd()*160,th=rnd()*6.28;ctx.moveTo(x,y);ctx.quadraticCurveTo(x+Math.cos(th+.6)*l*.5,y+Math.sin(th+.6)*l*.5,x+Math.cos(th)*l,y+Math.sin(th)*l)}ctx.stroke();seed=(Date.now()%2147483646)+1}
+for(const p of parts){const t=p.tr;if(t.length>4){ctx.beginPath();ctx.moveTo(t[0],t[1]);for(let i=2;i<t.length;i+=2)ctx.lineTo(t[i],t[i+1]);ctx.strokeStyle='rgba(255,92,114,.28)';ctx.lineWidth=1;ctx.stroke()}
+const g=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*3.2);g.addColorStop(0,`rgba(255,235,238,${p.b})`);g.addColorStop(.35,`rgba(255,92,114,${p.b*.8})`);g.addColorStop(1,'rgba(255,92,114,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(p.x,p.y,p.r*3.2,0,6.2832);ctx.fill()}}
+function readout(){const a=alphaOf(T);tout.textContent=T.toFixed(1)+' °C';aout.textContent=a.toFixed(2);sout.textContent=stateOf(a)}
+slider.addEventListener('input',()=>{auto=false;T=+slider.value;readout();if(reduce){for(let i=0;i<60;i++)step();draw()}});
+let last=0;function loop(ts){if(ts-last>33){last=ts;if(auto){T+=dir*0.03;if(T>26){dir=-1}if(T<6){dir=1}slider.value=T;readout()}step();draw()}requestAnimationFrame(loop)}
+const ro=new ResizeObserver(size);ro.observe(cv);readout();
+if(!reduce)requestAnimationFrame(loop);
+}
+</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script>
+{const b=document.getElementById('openall'),ds=[...document.querySelectorAll('details.pj')];
+const sync=()=>{b.textContent=ds.every(d=>d.open)?'Collapse all projects':'Expand all projects'};
+b.addEventListener('click',()=>{const o=!ds.every(d=>d.open);ds.forEach(d=>d.open=o);sync()});
+ds.forEach(d=>d.addEventListener('toggle',sync));
+const h=location.hash.slice(1);}
+</script>
+</body>
+</html>
